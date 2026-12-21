@@ -18,8 +18,8 @@
     "release": "turbo run test build --filter=@gnoud-ui/react && changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "turbo": "^2.11.7",
+    "@changesets/cli": "^3.2.0",
+    "turbo": "^2.11.17",
     "typescript": "^5"
   },
   "description": "gnoud-ui monorepo: the @gnoud-ui/react component library and its documentation site.",
